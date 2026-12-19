@@ -569,6 +569,24 @@
         "url": "https://actuated.com/pricing",
         "read": "2026-11-07"
       }
+    },
+    {
+      "runner": "PC Place",
+      "hosting": "hosted",
+      "usd_per_minute": {
+        "2": 0.0005,
+        "4": 0.00097
+      },
+      "memory_gb": {
+        "2": 8,
+        "4": 16
+      },
+      "how_you_pay": "Per minute at the size's rate while the job's VM exists, billed to a PC Place account: 2 vCPU 8 GB (pc-place-8gb) $0.0005, 4 vCPU 16 GB (pc-place-16gb) $0.00097; a 2 vCPU 4 GB size is $0.00027; no 8 vCPU size. A fresh VM per job, deleted when the job ends.",
+      "source": {
+        "name": "PC Place's GitHub Actions runners page",
+        "url": "https://pc.place/guides/github-actions-runners",
+        "read": "2026-12-19"
+      }
     }
   ],
   "github": {

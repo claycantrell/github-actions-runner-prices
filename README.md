@@ -52,6 +52,7 @@ List price before free or included usage.
 | [Bitrise Build Hub](https://bitrise.io/pricing) | 4 vCPU $0.0125 |  |
 | [Cirrus Runners](https://cirrus-runners.app/pricing/) | not published per minute |  |
 | [Actuated](https://actuated.com/pricing) | not published per minute |  |
+| [PC Place](https://pc.place/guides/github-actions-runners) | 2 vCPU $0.0005, 4 vCPU $0.00097 | 8 and 16 GB; also 2 vCPU 4 GB at $0.00027; no 8 vCPU size (read 2026-12-19) |
 
 
 ## GitHub's included usage
