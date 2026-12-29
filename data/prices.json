@@ -450,6 +450,48 @@
       }
     },
     {
+      "runner": "Zipline",
+      "provider": "Zipline",
+      "hosting": "hosted",
+      "usd_per_minute": {
+        "2": 0.002,
+        "4": 0.004,
+        "8": 0.008
+      },
+      "memory_gb": {
+        "2": 8,
+        "4": 16,
+        "8": 32
+      },
+      "labels": {
+        "2": "zipline-2vcpu",
+        "4": "zipline-4vcpu",
+        "8": "zipline-8vcpu"
+      },
+      "basic_minutes_per_dollar_vs_this": "2\u00d7",
+      "how_you_pay": "Per minute, no plan. 12,000 free vCPU-minutes a month: 6,000 minutes at 2 vCPU, 3,000 at 4 vCPU or 1,500 at 8.",
+      "free_minutes_per_month": 6000,
+      "metering": {
+        "unit": "millisecond",
+        "rule": "Billed by the millisecond of job time, no minimum; queued time not billed",
+        "source": "Zipline's pricing page"
+      },
+      "source": {
+        "name": "Zipline's pricing page",
+        "url": "https://zipline.fast/pricing",
+        "read": "2026-12-27"
+      },
+      "plans": [
+        {
+          "name": null,
+          "usd_per_month": 0,
+          "included_usd": 12,
+          "allowance": "free",
+          "note": "12,000 vCPU-minutes a month: 6,000 minutes at 2 vCPU, 3,000 at 4 vCPU or 1,500 at 8 vCPU, worth $12 at every size"
+        }
+      ]
+    },
+    {
       "runner": "BuildJet",
       "provider": "BuildJet",
       "hosting": "shut down",

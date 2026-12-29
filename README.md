@@ -19,6 +19,7 @@ Per-minute list prices for GitHub-hosted runners and the hosted services that re
 | [StarSling](https://starsling.dev/pricing) | hosted | $0.004 | $0.008 | $0.016 | 33% less |
 | [Avrea](https://avrea.com/pricing) | hosted | $0.004 | $0.008 | $0.016 | 33% less |
 | [compiler.dev](https://compiler.dev/pricing) | hosted | $0.002 | $0.004 | $0.008 | 67% less |
+| [Zipline](https://zipline.fast/pricing) | hosted | $0.002 | $0.004 | $0.008 | 67% less |
 | [BuildJet](https://buildjet.com/for-github-actions/blog/we-are-shutting-down) | shut down 2026-03-31 | — | — | — | — |
 
 RunsOn runs in your own AWS account: its figure is spot compute plus its licence, not a hosted price. BuildJet stopped running jobs on 2026-03-31.
